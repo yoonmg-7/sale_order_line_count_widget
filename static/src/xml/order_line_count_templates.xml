@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+   <t t-name="sale_order_line_count.orderLineCount">
+       <a t-on-click="showPopup" t-attf-class="fa fa-info-circle"/>
+   </t>
+   <t t-name="sale_order_line_count.OrderLineCountPopOver">
+       <div class="p-2">
+            <table class="table table-borderless table-sm mb-0">
+                <tbody>
+                    <tr>
+                        <td><strong>Order line count:</strong></td>
+                        <td>
+                            <span class="badge bg-primary text-white" t-esc="props.record.data.order_line_count"/>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Total quantity:</strong></td>
+                        <td>
+                            <span class="badge bg-success text-white" t-esc="props.record.data.num_qty"/>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+   </t>
+</templates>
